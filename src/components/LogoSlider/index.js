@@ -29,7 +29,7 @@ const LOGOS = [
   { src: '/img/logos/ntust.png', alt: 'NTUST', width: 316, height: 316 },
   { src: '/img/logos/kfueit.png', alt: 'kfueit', width: 200, height: 200 },
   { src: '/img/logos/brin.png', alt: 'BRIN', width: 101, height: 97 },
-  { src: '/img/logos/aintlab.png', alt: 'AINTLab', width: 100, height: 100 },
+  { src: '/img/logos/ainlab.png', alt: 'AINTLab', width: 100, height: 100 },
 ];
 
 export default function LogoSlider() {

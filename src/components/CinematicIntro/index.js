@@ -3,7 +3,7 @@ import clsx from 'clsx';
 import Translate, {translate} from '@docusaurus/Translate';
 import styles from './styles.module.css';
 
-const INTRO_SEEN_KEY = 'aintlab.introSeen.v1';
+const INTRO_SEEN_KEY = 'ainlab.introSeen.v1';
 
 /**
  * Full-screen cinematic first-visit intro (voiceover + particle morph
@@ -102,8 +102,8 @@ export default function CinematicIntro({audioSrc, fading, onDone, onSkip}) {
       handleRef.current = handle;
       handle.resize(window.innerWidth, window.innerHeight, dpr());
       // Tuning hook while the timeline is being tweaked (harmless in prod):
-      // window.__aintlabIntroSeek(12) jumps the show to t=12s.
-      window.__aintlabIntroSeek = (t) => handle.seek(t);
+      // window.__ainlabIntroSeek(12) jumps the show to t=12s.
+      window.__ainlabIntroSeek = (t) => handle.seek(t);
     });
 
     const onResize = () => {
@@ -115,7 +115,7 @@ export default function CinematicIntro({audioSrc, fading, onDone, onSkip}) {
     return () => {
       cancelled = true;
       window.removeEventListener('resize', onResize);
-      delete window.__aintlabIntroSeek;
+      delete window.__ainlabIntroSeek;
       if (gyroCleanupRef.current) {
         gyroCleanupRef.current();
         gyroCleanupRef.current = null;

@@ -3,7 +3,7 @@ import styles from './styles.module.css';
 
 const LogoMark = require('@site/static/img/favicon.svg').default;
 
-const INTRO_SEEN_KEY = 'aintlab.introSeen.v1';
+const INTRO_SEEN_KEY = 'ainlab.introSeen.v1';
 
 function getSiteTheme() {
   if (typeof document === 'undefined') {

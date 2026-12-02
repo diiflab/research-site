@@ -47,8 +47,8 @@ npm run serve    # serves the built output at http://localhost:3000
 ### Development
 
 ```bash
-docker build --target development -t aintlab:dev .
-docker run -p 3000:3000 aintlab:dev
+docker build --target development -t ainlab:dev .
+docker run -p 3000:3000 ainlab:dev
 ```
 
 > Stop the container before running a production build.
@@ -56,8 +56,8 @@ docker run -p 3000:3000 aintlab:dev
 ### Production
 
 ```bash
-docker build -t aintlab:latest .
-docker run --rm -p 3000:80 aintlab:latest
+docker build -t ainlab:latest .
+docker run --rm -p 3000:80 ainlab:latest
 ```
 
 ---

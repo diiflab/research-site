@@ -116,7 +116,7 @@ const config = {
 
   headTags: [
     // First-visit cinema mode, pre-paint: on the homepage, when the intro has
-    // not been seen (aintlab.introSeen.v1) and motion is allowed, mark the
+    // not been seen (ainlab.introSeen.v1) and motion is allowed, mark the
     // document before the first paint so the navbar/page content never flash
     // ahead of the Hero3D intro. The class is reconciled (removed or swapped
     // for intro-running) by HomepageHeader once React hydrates; a CSS timer
@@ -127,7 +127,7 @@ const config = {
       tagName: 'script',
       attributes: {},
       innerHTML:
-        "(function(){try{var p=location.pathname;if(!/^\\/(ko\\/?)?(index\\.html)?$/.test(p))return;if(window.localStorage.getItem('aintlab.introSeen.v1')==='1')return;if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;var d=document.documentElement;d.classList.add('intro-pending');d.setAttribute('data-intro-pending','1');}catch(e){}})();",
+        "(function(){try{var p=location.pathname;if(!/^\\/(ko\\/?)?(index\\.html)?$/.test(p))return;if(window.localStorage.getItem('ainlab.introSeen.v1')==='1')return;if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;var d=document.documentElement;d.classList.add('intro-pending');d.setAttribute('data-intro-pending','1');}catch(e){}})();",
     },
     // Preload the two most-used self-hosted Inter weights (body text + bold
     // headings) so they're discovered by the browser's preload scanner
@@ -202,17 +202,17 @@ const config = {
     // Site-wide banner above the navbar. Bump `id` when the message changes so
     // visitors who dismissed the previous one see the new announcement.
 
-    //announcementBar: {
-    //  id: 'gs2027',
+    announcementBar: {
+      id: 'graform2027',
       // English source. Translations (keyed by `id`) and locale-prefixed
       // links are handled by src/theme/AnnouncementBar/Content — add the
       // Korean copy there when you bump the id.
-    //  content:
-    //    '📢 We\'re hiring graduate students for Spring 2027! Applications open 8 October, 10:00 KST. <a href="/gs2027">See the call for applications →</a>',
-    //  backgroundColor: '#0e59a9',
-    //  textColor: '#ffffff',
-    //  isCloseable: true,
-    //},
+      content:
+        '📢 AIN 대학원생 및 학부연구생을 모집합니다! <a href="https://ain.kookmin.ac.kr/joinus123" target="_blank" rel="noopener noreferrer">지원서 바로가기→</a>',
+      backgroundColor: '#0e59a9',
+      textColor: '#ffffff',
+      isCloseable: true,
+    },
     // Colour mode: follow the visitor's OS light/dark preference on first
     // visit, keep the navbar toggle so they can override it, and let Docusaurus
     // persist that choice in localStorage (key: "theme") across sessions.
@@ -260,6 +260,11 @@ const config = {
         },
         items: [
           {
+            to: 'team',
+            position: 'left',
+            label: 'Our Team',
+          },
+          {
             // Research output, grouped so the bar balances around the centred
             // logo instead of carrying six flat left-aligned links.
             type: 'dropdown',
@@ -274,28 +279,29 @@ const config = {
                 to: '/publications',
                 label: 'Publications',
               },
+              //{
+              //  to: '/gallery',
+              //  label: 'Gallery',
+              //},
+              //{
+              //  to: '/updates',
+              //  label: 'Updates',
+              //},
             ],
           },
-          {
+          //{
             // Everything about the lab itself — people, life, and news.
-            type: 'dropdown',
-            position: 'left',
-            label: 'AIN Lab',
-            items: [
-              {
-                to: '/team',
-                label: 'The Team',
-              },
-              {
-                to: '/gallery',
-                label: 'Gallery',
-              },
-              {
-                to: '/updates',
-                label: 'Updates',
-              },
-            ],
-          },
+          //  type: 'dropdown',
+          //  position: 'left',
+          //  label: 'AIN Lab',
+          //  items: [
+          //    {
+          //      to: '/team',
+          //      label: 'The Team',
+          //    },
+          //  ],
+          //},
+
           {
             // Formerly an external link to courses.muhammadsyafrudin.com; the
             // courses site now lives under /courses. The dropdown carries the

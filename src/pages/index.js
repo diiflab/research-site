@@ -114,7 +114,7 @@ function HomepageHeader() {
   useEffect(() => {
     let play = false;
     try {
-      play = window.localStorage.getItem('aintlab.introSeen.v1') !== '1';
+      play = window.localStorage.getItem('ainlab.introSeen.v1') !== '1';
     } catch (err) {
       play = false;
     }
@@ -163,7 +163,7 @@ function HomepageHeader() {
     // experience. Clearing the seen-flag lets it run its full course again;
     // 'show' unmounts Hero3D and re-veils the chrome while the gate is up.
     try {
-      window.localStorage.removeItem('aintlab.introSeen.v1');
+      window.localStorage.removeItem('ainlab.introSeen.v1');
     } catch (err) {
       // Best effort.
     }
@@ -355,9 +355,9 @@ function LabStats() {
   );
 }
 
-function WhyAINTLab() {
+function Whyainlab() {
   return (
-    <section id="why-aintlab" className={`${styles.whySection} section-with-bg-text bg-text--collaboration`}>
+    <section id="why-ainlab" className={`${styles.whySection} section-with-bg-text bg-text--collaboration`}>
       <div className="container">
         <p className={clsx(styles.kicker, 'text--center')}>
           <Translate id="home.why.kicker">Identity</Translate>
@@ -381,9 +381,9 @@ function WhyAINTLab() {
   );
 }
 
-function JoinAINTLab() {
+function Joinainlab() {
   return (
-    <section id="join-aintlab" className={`${styles.ctaSection} section-with-bg-text bg-text--future`}>
+    <section id="join-ainlab" className={`${styles.ctaSection} section-with-bg-text bg-text--future`}>
       <div className="container">
         <div className={clsx(styles.ctaCard, 'reveal')}>
           <p className={styles.kicker}>
@@ -439,9 +439,9 @@ function AcademicGenealogy() {
 
 // <AcademicGenealogy />
 // <LabStats />
-// <WhyAINTLab />
+// <Whyainlab />
 /*
-<section id="collaborate" className="section-with-bg-text bg-text--aintlab">
+<section id="collaborate" className="section-with-bg-text bg-text--ainlab">
           <CollaborateWithUs/>
         </section>
         <section id="partners">
@@ -450,7 +450,7 @@ function AcademicGenealogy() {
         <section id="featured-papers">
           <FeaturedPapers/>
         </section>
-<JoinAINTLab />
+<Joinainlab />
 */
 
 export default function Home() {

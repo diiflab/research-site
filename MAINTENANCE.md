@@ -381,7 +381,7 @@ All in `docusaurus.config.js` unless noted.
 | Fonts | `src/css/custom.css`: Inter (Latin, self-hosted) and Pretendard (Korean, from the `pretendard` package) |
 
 **Homepage first-visit intro.** The cinematic intro plays once per browser. It
-uses the localStorage key `aintlab.introSeen.v1`; clear that key in DevTools
+uses the localStorage key `ainlab.introSeen.v1`; clear that key in DevTools
 to see it again. Its voiceover and subtitles are English in both languages, and
 the subtitles are timed to the audio, so don't edit them without re-timing.
 
@@ -555,9 +555,9 @@ That's harmless. Scripts that search file contents should normalise `\r\n` first
 
 | Key | Storage | Purpose |
 |---|---|---|
-| `aintlab.introSeen.v1` | localStorage | First-visit cinematic intro has been seen or skipped |
-| `aintlab.askAiNudge.v1` | localStorage | Visitor dismissed the AINBot tip bubble |
-| `aintlab.askAiNudge.seen` | sessionStorage | Tip already shown this session |
+| `ainlab.introSeen.v1` | localStorage | First-visit cinematic intro has been seen or skipped |
+| `ainlab.askAiNudge.v1` | localStorage | Visitor dismissed the AINBot tip bubble |
+| `ainlab.askAiNudge.seen` | sessionStorage | Tip already shown this session |
 | `theme` | localStorage | Light/dark choice (Docusaurus) |
 | `docusaurus.announcement.id`, `docusaurus.announcement.dismiss` | localStorage | Announcement bar dismissed; reset when the bar's `id` changes (Docusaurus) |
 

@@ -11,8 +11,8 @@ import Translate, {translate} from '@docusaurus/Translate';
  *  - once per session, and never again once dismissed,
  *  - it leaves on its own, and gets out of the way the moment the chat opens.
  */
-const DISMISSED_KEY = 'aintlab.askAiNudge.v1';
-const SEEN_KEY = 'aintlab.askAiNudge.seen';
+const DISMISSED_KEY = 'ainlab.askAiNudge.v1';
+const SEEN_KEY = 'ainlab.askAiNudge.seen';
 const BUTTON_SELECTOR = 'button.DocSearch-SidepanelButton';
 const PANEL_SELECTOR = '.DocSearch-Sidepanel-Container';
 

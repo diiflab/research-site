@@ -903,7 +903,7 @@ thead th:empty {
 }
 
 /* Variant 1: Applied INtelligence (AIN) Lab */
-.bg-text--aintlab::before {
+.bg-text--ainlab::before {
   content: 'Applied INtelligence (AIN) Lab';
 }
 
